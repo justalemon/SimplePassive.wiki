@@ -29,3 +29,10 @@ Sets the Alpha or Transparency value of the entities that have passive mode enab
 * Default: 0
 
 If the combat between players should be disabled. A value of 0 will keep it enabled, while anything else will disable it.
+
+## simplepassive_cooldown
+
+* Type: int
+* Default: 0
+
+The cooldown every time the players change their own cooldowns. Does not applies to server exports, only to client invoked events and commands. Available in version 2.0 and higher.
