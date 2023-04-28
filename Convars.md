@@ -30,6 +30,13 @@ Sets the Alpha or Transparency value of the entities that have passive mode enab
 
 If the combat between players should be disabled. A value of 0 will keep it enabled, while anything else will disable it.
 
+## simplepassive_makeinvincible
+
+* Type: int
+* Default: 0
+
+If the player with passive mode enabled should be set invincible. A value other than zero will make the player invincible. Available in version 1.2 and higher.
+
 ## simplepassive_cooldown
 
 * Type: int
