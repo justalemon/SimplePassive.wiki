@@ -35,4 +35,4 @@ If the combat between players should be disabled. A value of 0 will keep it enab
 * Type: int
 * Default: 0
 
-The cooldown every time the players change their own cooldowns. Does not applies to server exports, only to client invoked events and commands. Available in version 2.0 and higher.
+The cooldown every time the players change their own cooldowns, in milliseconds. Does not applies to server exports, only to client invoked events and commands. Available in version 2.0 and higher.
