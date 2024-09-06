@@ -1,34 +1,31 @@
-All of the commands are server sided.
+# Server
 
-# Unrestricted
-
-## /passivetoggle
+## /xpadd \<id\> \<amount\>
 
 * Parameters:
-  * This command does not take any parameters.
+  * id (int): The ID of the Player
+  * amount (int): The amount of XP to add to a player
 
-Toggles the activation of Passive Mode for the current player. This command is server sided but can only be executed by clients.
+Adds a specific amount of XP to a player.
 
-# Restricted
-
-## /passiveoverride \<id\> \<activation\>
-
-* Parameters:
-  * id (int): The Server ID of the Client.
-  * activation (int): The value to set (0 is disabled, anything else is enabled).
-
-Overrides the Passive Mode Activation of a user. In other words, it doesn't allow the player to change the passive mode of itself, even if he is allowed via ace's. This is meant to be used temporarily as a moderation action (for example, enabling passive by force to players that are ramming other users).
-
-## /passiveclear \<id\>
+## /xpremove \<id\> \<amount\>
 
 * Parameters:
-  * id (int): The Server ID of the Client.
+  * id (int): The ID of the Player
+  * amount (int): The amount of XP to remove to a player
 
-Removes an Override from a player, allowing him to change the passive mode once again via /passivetoggle.
+Removes a specific amount of XP to a player.
 
-## /passiveoverrides
+## /xpinfo \<id\>
 
 * Parameters:
-  * This command does not take any parameters.
+  * id (int): The ID of the Player
 
-Lists the current overrides set.
+Gets the XP and Level of a player that is connected to the server.
+
+## /xpinfo \<license\>
+
+* Parameters:
+  * license (int): The license of a Player
+
+Gets the XP and Level of a player by it's license. They don't need to be connected to the server.
